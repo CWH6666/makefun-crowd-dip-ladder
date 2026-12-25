@@ -6,6 +6,6 @@
  * trimming, and preserve the original scout and confirmed loss limits.
  */
 import { runBot } from './vendor/makefun-bot.ts'
-import { createStrategy, PARAMS_A } from './strategy.ts'
+import { createStrategy, PARAMS_A } from './engine.ts'
 
 await runBot(createStrategy(PARAMS_A))
